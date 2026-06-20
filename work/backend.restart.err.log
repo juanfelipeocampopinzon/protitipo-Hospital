@@ -1,0 +1,9 @@
+
+[notice] A new release of pip is available: 26.0.1 -> 26.1.2
+[notice] To update, run: C:\Users\Juan\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\python.exe -m pip install --upgrade pip
+INFO:     Will watch for changes in these directories: ['C:\\Users\\Juan\\Documents\\Codex\\2026-06-14\\quiero-desarrollar-un-software-prototipo-no\\backend']
+INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+INFO:     Started reloader process [32348] using WatchFiles
+INFO:     Started server process [26672]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.

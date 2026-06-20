@@ -1,0 +1,94 @@
+Requirement already satisfied: fastapi==0.115.6 in C:\Users\Juan\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\site-packages (from -r requirements.txt (line 1)) (0.115.6)
+Requirement already satisfied: uvicorn==0.32.1 in C:\Users\Juan\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\site-packages (from uvicorn[standard]==0.32.1->-r requirements.txt (line 2)) (0.32.1)
+Requirement already satisfied: sqlalchemy==2.0.36 in C:\Users\Juan\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\site-packages (from -r requirements.txt (line 3)) (2.0.36)
+Requirement already satisfied: python-jose==3.3.0 in C:\Users\Juan\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\site-packages (from python-jose[cryptography]==3.3.0->-r requirements.txt (line 4)) (3.3.0)
+Requirement already satisfied: passlib==1.7.4 in C:\Users\Juan\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\site-packages (from passlib[bcrypt]==1.7.4->-r requirements.txt (line 5)) (1.7.4)
+Requirement already satisfied: bcrypt==4.0.1 in C:\Users\Juan\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\site-packages (from -r requirements.txt (line 6)) (4.0.1)
+Requirement already satisfied: python-docx==1.1.2 in C:\Users\Juan\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\site-packages (from -r requirements.txt (line 7)) (1.1.2)
+Requirement already satisfied: reportlab==4.2.5 in C:\Users\Juan\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\site-packages (from -r requirements.txt (line 8)) (4.2.5)
+Requirement already satisfied: pydantic==2.10.4 in C:\Users\Juan\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\site-packages (from pydantic[email]==2.10.4->-r requirements.txt (line 9)) (2.10.4)
+Requirement already satisfied: httpx==0.28.1 in C:\Users\Juan\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\site-packages (from -r requirements.txt (line 10)) (0.28.1)
+Requirement already satisfied: starlette<0.42.0,>=0.40.0 in C:\Users\Juan\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\site-packages (from fastapi==0.115.6->-r requirements.txt (line 1)) (0.41.3)
+Requirement already satisfied: typing-extensions>=4.8.0 in C:\Users\Juan\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\site-packages (from fastapi==0.115.6->-r requirements.txt (line 1)) (4.15.0)
+Requirement already satisfied: annotated-types>=0.6.0 in C:\Users\Juan\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\site-packages (from pydantic==2.10.4->pydantic[email]==2.10.4->-r requirements.txt (line 9)) (0.7.0)
+Requirement already satisfied: pydantic-core==2.27.2 in C:\Users\Juan\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\site-packages (from pydantic==2.10.4->pydantic[email]==2.10.4->-r requirements.txt (line 9)) (2.27.2)
+Requirement already satisfied: click>=7.0 in C:\Users\Juan\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\site-packages (from uvicorn==0.32.1->uvicorn[standard]==0.32.1->-r requirements.txt (line 2)) (8.4.1)
+Requirement already satisfied: h11>=0.8 in C:\Users\Juan\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\site-packages (from uvicorn==0.32.1->uvicorn[standard]==0.32.1->-r requirements.txt (line 2)) (0.16.0)
+Requirement already satisfied: greenlet!=0.4.17 in C:\Users\Juan\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\site-packages (from sqlalchemy==2.0.36->-r requirements.txt (line 3)) (3.5.1)
+Requirement already satisfied: ecdsa!=0.15 in C:\Users\Juan\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\site-packages (from python-jose==3.3.0->python-jose[cryptography]==3.3.0->-r requirements.txt (line 4)) (0.19.2)
+Requirement already satisfied: rsa in C:\Users\Juan\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\site-packages (from python-jose==3.3.0->python-jose[cryptography]==3.3.0->-r requirements.txt (line 4)) (4.9.1)
+Requirement already satisfied: pyasn1 in C:\Users\Juan\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\site-packages (from python-jose==3.3.0->python-jose[cryptography]==3.3.0->-r requirements.txt (line 4)) (0.6.3)
+Requirement already satisfied: lxml>=3.1.0 in C:\Users\Juan\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\site-packages (from python-docx==1.1.2->-r requirements.txt (line 7)) (6.0.2)
+Requirement already satisfied: pillow>=9.0.0 in C:\Users\Juan\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\site-packages (from reportlab==4.2.5->-r requirements.txt (line 8)) (12.2.0)
+Requirement already satisfied: chardet in C:\Users\Juan\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\site-packages (from reportlab==4.2.5->-r requirements.txt (line 8)) (7.4.3)
+Requirement already satisfied: anyio in C:\Users\Juan\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\site-packages (from httpx==0.28.1->-r requirements.txt (line 10)) (4.13.0)
+Requirement already satisfied: certifi in C:\Users\Juan\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\site-packages (from httpx==0.28.1->-r requirements.txt (line 10)) (2026.5.20)
+Requirement already satisfied: httpcore==1.* in C:\Users\Juan\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\site-packages (from httpx==0.28.1->-r requirements.txt (line 10)) (1.0.9)
+Requirement already satisfied: idna in C:\Users\Juan\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\site-packages (from httpx==0.28.1->-r requirements.txt (line 10)) (3.18)
+Requirement already satisfied: email-validator>=2.0.0 in C:\Users\Juan\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\site-packages (from pydantic[email]==2.10.4->-r requirements.txt (line 9)) (2.3.0)
+Requirement already satisfied: cryptography>=3.4.0 in C:\Users\Juan\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\site-packages (from python-jose[cryptography]==3.3.0->-r requirements.txt (line 4)) (49.0.0)
+Requirement already satisfied: colorama>=0.4 in C:\Users\Juan\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\site-packages (from uvicorn[standard]==0.32.1->-r requirements.txt (line 2)) (0.4.6)
+Requirement already satisfied: httptools>=0.6.3 in C:\Users\Juan\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\site-packages (from uvicorn[standard]==0.32.1->-r requirements.txt (line 2)) (0.8.0)
+Requirement already satisfied: python-dotenv>=0.13 in C:\Users\Juan\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\site-packages (from uvicorn[standard]==0.32.1->-r requirements.txt (line 2)) (1.2.2)
+Requirement already satisfied: pyyaml>=5.1 in C:\Users\Juan\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\site-packages (from uvicorn[standard]==0.32.1->-r requirements.txt (line 2)) (6.0.3)
+Requirement already satisfied: watchfiles>=0.13 in C:\Users\Juan\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\site-packages (from uvicorn[standard]==0.32.1->-r requirements.txt (line 2)) (1.2.0)
+Requirement already satisfied: websockets>=10.4 in C:\Users\Juan\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\site-packages (from uvicorn[standard]==0.32.1->-r requirements.txt (line 2)) (16.0)
+Requirement already satisfied: cffi>=2.0.0 in C:\Users\Juan\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\site-packages (from cryptography>=3.4.0->python-jose[cryptography]==3.3.0->-r requirements.txt (line 4)) (2.0.0)
+Requirement already satisfied: pycparser in C:\Users\Juan\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\site-packages (from cffi>=2.0.0->cryptography>=3.4.0->python-jose[cryptography]==3.3.0->-r requirements.txt (line 4)) (3.0)
+Requirement already satisfied: six>=1.9.0 in C:\Users\Juan\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\site-packages (from ecdsa!=0.15->python-jose==3.3.0->python-jose[cryptography]==3.3.0->-r requirements.txt (line 4)) (1.17.0)
+Requirement already satisfied: dnspython>=2.0.0 in C:\Users\Juan\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\site-packages (from email-validator>=2.0.0->pydantic[email]==2.10.4->-r requirements.txt (line 9)) (2.8.0)
+INFO:     127.0.0.1:59613 - "GET /docs HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59411 - "OPTIONS /auth/login HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59411 - "POST /auth/login HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59411 - "OPTIONS /users HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59411 - "OPTIONS /form-templates HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59411 - "GET /users HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59411 - "GET /form-templates HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52830 - "OPTIONS /patient-sessions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60721 - "GET /form-templates HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52830 - "GET /patient-sessions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63676 - "POST /patient-sessions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63676 - "GET /patient-sessions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63676 - "GET /form-templates HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53228 - "GET /patient-forms/m7DeKsjCRz1VQnoCWuyZSOke HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61615 - "GET /docs HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64343 - "GET /patient-sessions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51200 - "GET /form-templates HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51262 - "POST /auth/login HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51262 - "GET /form-templates HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51262 - "POST /patient-sessions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64369 - "GET /patient-forms/F9MW13sJ7J5l5-t_ST8OBb8O HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54325 - "GET /patient-forms/F9MW13sJ7J5l5-t_ST8OBb8O HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63083 - "OPTIONS /patient-sessions/1/responses HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63083 - "POST /patient-sessions/1/responses HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55770 - "OPTIONS /auth/login HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55770 - "POST /auth/login HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55770 - "GET /users HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55770 - "GET /form-templates HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60077 - "POST /auth/login HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60077 - "GET /form-templates HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60077 - "GET /patient-sessions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56251 - "OPTIONS /patient-sessions/1/generate-documents HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52775 - "POST /patient-sessions/1/generate-documents HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60786 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:60786 - "GET /documents/1/word HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51881 - "GET /documents/1/word HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51881 - "GET /documents/1/word HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60786 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:60786 - "GET /documents/1/word HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55928 - "GET /form-templates HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51722 - "GET /patient-sessions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51722 - "GET /patient-forms/F9MW13sJ7J5l5-t_ST8OBb8O HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60786 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:60786 - "GET /documents/1/word HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51722 - "GET /patient-forms/F9MW13sJ7J5l5-t_ST8OBb8O HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51722 - "GET /form-templates HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59228 - "GET /patient-sessions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57850 - "GET /patient-forms/F9MW13sJ7J5l5-t_ST8OBb8O HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57850 - "OPTIONS /form-templates HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57850 - "OPTIONS /patient-sessions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57850 - "GET /form-templates HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57850 - "GET /patient-sessions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51251 - "GET /patient-forms/F9MW13sJ7J5l5-t_ST8OBb8O HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58424 - "GET /patient-sessions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56720 - "GET /form-templates HTTP/1.1" 200 OK

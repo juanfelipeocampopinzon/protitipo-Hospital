@@ -1,0 +1,7 @@
+node_modules/
+dist/
+__pycache__/
+*.db
+frontend/.vite/
+backend/generated_documents/
+.env
